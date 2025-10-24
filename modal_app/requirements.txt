@@ -1,0 +1,10 @@
+modal>=0.66.0
+torch==2.6.0
+transformers==4.46.3
+tokenizers==0.20.3
+einops
+addict
+easydict
+Pillow
+accelerate
+flash-attn==2.7.3

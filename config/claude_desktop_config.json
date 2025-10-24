@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "deepseek-ocr": {
+      "command": "node",
+      "args": [
+        "/Users/username/deepseek-ocr-agent/mcp-server/dist/index.js"
+      ],
+      "env": {
+        "MODAL_TOKEN_ID": "your-modal-token-id",
+        "MODAL_TOKEN_SECRET": "your-modal-token-secret"
+      }
+    }
+  }
+}
